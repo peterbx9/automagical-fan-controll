@@ -1,0 +1,9 @@
+{
+  "curve": [
+    {"temp": 30, "speed": 25},
+    {"temp": 45, "speed": 35},
+    {"temp": 60, "speed": 55},
+    {"temp": 70, "speed": 75},
+    {"temp": 80, "speed": 100}
+  ]
+}
